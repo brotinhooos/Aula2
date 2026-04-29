@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Mercado - Home</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f9;
+        }
+
+        header {
+            background: #32a041;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .container {
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #32a041;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            background: #267a31;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>🛒 Mercado Online</h2>
+</header>
+
+<div class="container">
+    <h1>Bem-vindo ao Mercado 🚀</h1>
+    <p>Clique abaixo para ver os produtos</p>
+
+    <a href="{% url 'produtos:lista_produtos' %}">
+        Ver Produtos
+    </a>
+</div>
+
+</body>
+</html>
